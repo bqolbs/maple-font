@@ -7,7 +7,7 @@
     "ttf",
     "otf"
   ],
-  "use_hinted": true,
+  "use_hinted": false,
   "legacy_thin_weight_class": false,
   "standard_zero": false,
   "pool_size": 4,
